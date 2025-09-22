@@ -52,7 +52,7 @@ export default function GPAApp() {
 
   return (
     <div className="card">
-      <h1> GPA Calculator (Simple)</h1>
+      <h1> GPA Calculator </h1>
 
       <div className="row">
         <div className="col">
